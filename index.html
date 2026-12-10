@@ -5,307 +5,251 @@
 <meta name="google-site-verification" content="xcS1EJRf4Rl25TTBAShfAtedKZqYEi1GPIWNiTbb9uo" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Snehal Charnawala – Penetration Testing, Red Teaming & VAPT Consultant</title>
+<meta name="claude:search" content="A dark, cinematic one-page portfolio for an offensive security consultant, styled like a series on a streaming screen. Visitors browse services as episodes, career seasons, testing method, a sample finding, credits and engagement options, then book a scoping call. Black background, crimson glow, large condensed titles and a portrait billboard.">
 <meta name="description" content="Snehal Charnawala, offensive security consultant with 9+ years in penetration testing and red teaming. Web, API, mobile, network, cloud and AI application security assessments with evidence-backed reports.">
 <meta property="og:title" content="Snehal Charnawala – Offensive Security Consultant">
 <meta property="og:description" content="Web, API, mobile, network, cloud and AI security testing and red teaming, with reports your developers can act on.">
 <meta property="og:type" content="website">
-<meta name="claude:search" content="A one-page portfolio website for an offensive security consultant offering web and API VAPT, mobile app testing, network and configuration review, cloud security review, red teaming and AI application security. Visitors read the services, work experience, certifications, testing methodology, report deliverables and engagement models, then get in touch. Clean white page with dark ink, a yellow highlight and an attack-path diagram in the header.">
+<meta property="og:image" content="portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: calm, precise, consultancy-grade — proof over hype
-   IDEA: the page behaves like a pentest report: findings, scope, method, evidence
-   PICTURE: an attack-path graph from recon to objective, with the control that stops it
-   COLOUR and TYPE: white, ink #101418, one warm-yellow slab, slate; Manrope throughout
-   LAYOUT: hero graph full-width under the title, services grid, method rail, report sample, models, contact */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mut:light-dark(#4d5866,#a3adba);--line:light-dark(#e3e7ec,#2a313a);--card:light-dark(#f6f7f9,#171c23);--y:#ffd84a;--yink:#101418;--red:light-dark(#c8322b,#ff6b5f);--grn:light-dark(#1f7a4d,#54c98d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE: cinematic and confident, but precise — a security consultant's work told as a series
+   IDEA: a streaming title page — billboard, episodes, seasons, credits, "to be continued"
+   PICTURE: the portrait billboard with crimson glow, fading into black
+   COLOUR and TYPE: near-black, one crimson, warm white; Anton titles, Inter body
+   LAYOUT: full-bleed billboard, horizontal episode rail, season tabs, method strip, report card, credits, CTA */
+:root{color-scheme:dark;--bg:#0a0a0c;--bg2:#141418;--card:#1a1a20;--ink:#f4f1ec;--mut:#a7a3ad;--line:#2a2a31;--red:#d7263d;--red2:#ff4d5e}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.02em}h3{font-size:19px;font-weight:700}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance}h2{font:400 clamp(30px,4vw,46px)/1.05 Anton,Impact,sans-serif;letter-spacing:.01em}h3{font-size:18px;font-weight:700}
 p{margin:0}a{color:inherit}.wrap{max-width:1240px;margin:0 auto}.mut{color:var(--mut)}
-.band{padding:clamp(40px,5vw,80px) max(5vw,16px)}.lede{font-size:17px;max-width:62ch;color:var(--mut);margin-top:14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:10px;font:700 15px Manrope,sans-serif;text-decoration:none;border:2px solid var(--ink);cursor:pointer;background:transparent;color:var(--ink)}.btn.p{background:var(--ink);color:var(--bg)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.band{padding:clamp(40px,5vw,72px) max(4vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:6px;font:700 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.play{background:var(--ink);color:#0a0a0c}.btn.info{background:rgba(110,110,120,.45);color:var(--ink)}
+.btn:hover{filter:brightness(1.1)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--red2);outline-offset:2px}
+.scroll{overflow-x:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
-.brand{font-weight:800;font-size:17px;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
-.mark{width:30px;height:30px;border-radius:8px;background:var(--y);color:var(--yink);display:grid;place-items:center;font-weight:800;font-size:14px}
-.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.links a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:10px 10px;border-radius:8px;color:var(--mut)}.links a:hover{color:var(--ink);background:var(--card)}
-@media(max-width:700px){.nav .btn{display:none}.links{width:100%}}
+.nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s;background:linear-gradient(#0a0a0ce6,#0a0a0c00)}
+.nav.solid{background:#0a0a0cf2;box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;padding:14px max(4vw,16px);flex-wrap:wrap}
+.logo{font:400 24px Anton,sans-serif;letter-spacing:.04em;color:var(--red);text-decoration:none;margin-right:auto}
+.nl{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}.nl a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:#d6d2da;padding:8px 10px}.nl a:hover{color:#fff}
+@media(max-width:640px){.nl{width:100%}}
 </style>
-<nav class="nav"><div class="wrap">
-  <a class="brand" href="#top"><span class="mark" id="initials">SC</span><span id="navName">Snehal Charnawala</span></a>
-  <div class="links scroll"><a href="#services">Services</a><a href="#method">Method</a><a href="#experience">Experience</a><a href="#report">Reports</a><a href="#engage">Engagements</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
-  <a class="btn p" href="#contact">Book a scoping call</a>
+<nav class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top">SNEHAL</a>
+  <div class="nl"><a href="#episodes">Episodes</a><a href="#seasons">Seasons</a><a href="#method">Method</a><a href="#report">Report</a><a href="#credits">Credits</a><a href="#engage">Engagements</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <style>
-.hero{padding-top:clamp(36px,5vw,72px);padding-bottom:0}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
-.hero h1{font-size:clamp(34px,5.2vw,56px);font-weight:800;letter-spacing:-.03em}
-.hero h1 span{background:var(--y);color:var(--yink);padding:0 .15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.who{font-weight:700;font-size:15px;margin-bottom:14px;color:var(--mut)}
-.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.facts div{background:var(--bg);padding:16px}.facts b{display:block;font-size:22px;font-weight:800}.facts small{color:var(--mut);font-size:13px}
-.graph{margin-top:clamp(28px,4vw,48px);border-radius:18px;background:var(--card);border:1px solid var(--line);min-height:380px}
-.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mut);padding:12px 4px 0}.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-@media(max-width:820px){.hero .top{grid-template-columns:1fr}.graph{min-height:520px}}
+.hero{position:relative;min-height:min(100vh,860px);display:flex;align-items:flex-end;padding:120px max(4vw,16px) clamp(40px,6vw,80px);overflow:hidden}
+.hero .pic{position:absolute;inset:0 0 0 auto;width:min(62%,780px);background:url(portrait.jpg) center top/cover no-repeat}
+.hero .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,#0a0a0c99 30%,#0a0a0c00 60%),linear-gradient(0deg,var(--bg) 0%,#0a0a0c00 35%)}
+.hero .in{position:relative;max-width:1240px;margin:0 auto;width:100%}
+.tag{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:#e8e4ea}.tag b{color:var(--red);font:400 22px Anton,sans-serif;letter-spacing:.06em}
+.hero h1{font:400 clamp(56px,10vw,128px)/.92 Anton,Impact,sans-serif;letter-spacing:.01em;margin:14px 0 12px;max-width:9ch;text-shadow:0 4px 30px #000}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:15px;font-weight:600;color:#ddd}
+.meta .m{color:#46d369}.meta .age{border:1px solid #888;padding:0 6px;font-size:13px}
+.hero .lede{max-width:52ch;font-size:clamp(16px,1.6vw,18px);margin-top:14px;color:#e6e2e8;text-shadow:0 2px 12px #000}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.chips span{font-size:13px;font-weight:600;padding:5px 12px;border-radius:99px;background:#ffffff14;border:1px solid #ffffff22}
+@media(max-width:760px){.hero{min-height:auto;padding:0 0 40px;flex-direction:column;align-items:stretch}.hero .in{padding:0 16px}.hero .pic{position:relative;width:100%;height:480px;inset:auto;background-position:30% 20%}.hero .pic::after{background:linear-gradient(0deg,var(--bg) 0%,#0a0a0c00 45%)}.hero .in{margin-top:-90px}}
 </style>
-<header class="band hero" id="top"><div class="wrap">
-  <div class="top">
-    <div>
-      <p class="who" id="heroWho">Snehal Charnawala · Offensive security consultant</p>
-      <h1>I find the path an attacker would take, <span>before they do.</span></h1>
-      <p class="lede">Over nine years of manual, evidence-driven penetration testing and adversary simulation across web apps, APIs, mobile apps, networks, cloud and AI-enabled applications. Every finding is reproduced, proven and written so your engineers can fix it.</p>
-      <div class="ctas"><a class="btn p" href="#contact">Book a scoping call</a><a class="btn" href="#services">See services</a></div>
-    </div>
-    <div class="facts">
-      <div><b>9+ yrs</b><small>in penetration testing and red teaming</small></div>
-      <div><b>6</b><small>assessment services</small></div>
-      <div><b>1</b><small>free retest per engagement</small></div>
-    </div>
+<header class="hero" id="top">
+  <div class="pic" role="img" aria-label="Portrait of Snehal Charnawala"></div>
+  <div class="in">
+    <p class="tag"><b>S</b> OFFENSIVE SECURITY · A SERIES IN 6 EPISODES</p>
+    <h1>Snehal Charnawala</h1>
+    <div class="meta"><span class="m">Available for projects</span><span>9+ years</span><span class="age">AUTH ONLY</span><span>Web · API · Mobile · Cloud · Red Team · AI</span></div>
+    <p class="lede">I find the path an attacker would take, before they do. Manual, evidence-driven penetration testing and adversary simulation, written up so your engineers can fix it and your board can read it.</p>
+    <div class="ctas"><a class="btn play" href="#contact">▶&nbsp; Book a scoping call</a><a class="btn info" href="#episodes">ⓘ&nbsp; More info</a></div>
+    <div class="chips"><span>OWASP · ASVS · MASVS</span><span>MITRE ATT&amp;CK</span><span>CVSS 4.0</span><span>Free retest</span></div>
   </div>
-  <div class="graph fig"><svg id="path" role="img" aria-label="Attack path from reconnaissance through initial access, privilege escalation and lateral movement to the objective, with the control that breaks each step"></svg></div>
-  <div class="legend"><span><i style="background:var(--red)"></i>Attack step proven in testing</span><span><i style="background:var(--grn)"></i>Control recommended to break it</span><span>Illustrative path, not client data</span></div>
-</div></header>
+</header>
 
 <style>
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:32px}
-.svc{border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
-.svc .ic{width:44px;height:44px;border-radius:11px;background:var(--card);display:grid;place-items:center}
-.svc ul{margin:0;padding-left:18px;color:var(--mut);font-size:15px}.svc li{margin:3px 0}
-.std{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}.std b{color:var(--ink);font-weight:700}
+.rowh{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 2px 18px;scrollbar-width:thin}
+.ep{flex:0 0 min(84vw,330px);scroll-snap-align:start;background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--line);transition:transform .25s,border-color .25s;display:flex;flex-direction:column}
+.ep:hover{transform:translateY(-4px);border-color:var(--red)}
+.ep .top{height:120px;position:relative;background:radial-gradient(120% 120% at 80% 0%,#d7263d55,#1a1a20 60%);display:flex;align-items:flex-end;padding:14px}
+.ep .num{position:absolute;right:10px;top:-6px;font:400 92px/1 Anton,sans-serif;color:#ffffff12}
+.ep .top h3{font:400 24px/1 Anton,sans-serif;letter-spacing:.02em}
+.ep .body{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ep .d{color:var(--mut);font-size:14px}
+.ep ul{margin:0;padding-left:18px;font-size:14px}.ep li{margin:3px 0}
+.ep .std{margin-top:auto;font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding-top:10px}
+.arrows{display:flex;gap:8px}.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
 </style>
-<section class="band" id="services"><div class="wrap">
-  <h2>Six services, one standard of proof</h2>
-  <p class="lede">Each engagement is scoped in writing, tested manually and closed with a retest. Pick one, or combine them into a full adversary simulation.</p>
-  <div class="grid" id="svcGrid"></div>
-</div></section>
-
-<style>
-.method{background:var(--ink);color:var(--bg)}.method .lede{color:color-mix(in srgb,var(--bg) 70%,transparent)}
-.rail{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:36px;counter-reset:ph}
-.ph{border-top:3px solid color-mix(in srgb,var(--bg) 25%,transparent);padding-top:14px}.ph:first-child{border-color:var(--y)}
-.ph h3{font-size:16px}.ph p{font-size:14px;margin-top:6px;color:color-mix(in srgb,var(--bg) 72%,transparent)}
-.ph .n{font-weight:800;font-size:13px;color:var(--y);display:block;margin-bottom:6px}
-@media(max-width:1000px){.rail{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.rail{grid-template-columns:1fr}}
-</style>
-<section class="band method" id="method"><div class="wrap">
-  <h2>Nothing is tested until it is authorised in writing</h2>
-  <p class="lede">The method follows PTES, OWASP WSTG and MITRE ATT&amp;CK. Intrusive steps are approved before they run, and testing stops at once if a service is disrupted.</p>
+<section class="band" id="episodes"><div class="wrap">
+  <div class="rowh"><div><h2>Episodes</h2><p class="mut">Six services. Each one scoped in writing, tested by hand, closed with a retest.</p></div>
+  <div class="arrows"><button type="button" id="prev" aria-label="Previous episode">‹</button><button type="button" id="next" aria-label="Next episode">›</button></div></div>
   <div class="rail" id="rail"></div>
 </div></section>
 
 <style>
-.xp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:32px;align-items:start}
-.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
-.tl li{position:relative;padding:0 0 22px 22px}.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}.tl li:first-child::before{background:var(--y)}
-.tl .when{font-size:13px;font-weight:700;color:var(--mut);white-space:nowrap}.tl h3{font-size:17px;margin:2px 0}.tl .org{font-size:14px;color:var(--mut)}.tl p{font-size:15px;margin-top:6px}
-.side{display:grid;gap:16px}.box{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--card)}.box h3{font-size:16px;margin-bottom:10px}
-.box ul{margin:0;padding-left:18px;font-size:14px}.box li{margin:4px 0}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
-@media(max-width:820px){.xp{grid-template-columns:1fr}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--mut);font:700 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:#0a0a0c;border-color:var(--ink)}
+.season{margin-top:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(18px,4vw,48px);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3vw,36px)}
+.season .big{font:400 clamp(40px,6vw,72px)/1 Anton,sans-serif;color:var(--red)}
+.season h3{font-size:22px;margin:8px 0}
+.season ul{margin:0;padding-left:20px}.season li{margin:6px 0}
+@media(max-width:700px){.season{grid-template-columns:1fr}}
 </style>
-<section class="band" id="experience"><div class="wrap">
-  <h2>Nine years on the attacking side</h2>
-  <p class="lede">Nine-plus years of offensive security work, on both sides of the fence: breaking systems and helping the teams that defend them.</p>
-  <div class="xp">
-    <ol class="tl" id="tl"></ol>
-    <div class="side">
-      <div class="box"><h3>Certifications and training</h3><ul id="certs"></ul></div>
-      <div class="box"><h3>Education</h3><ul id="edu"></ul></div>
-      <div class="box"><h3>Tools</h3><div class="chips" id="tools"></div></div>
-    </div>
-  </div>
+<section class="band" id="seasons"><div class="wrap">
+  <h2>Seasons</h2><p class="mut">Nine-plus years, four seasons of the same craft getting sharper.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="season" id="season" role="tabpanel" aria-live="polite"></div>
 </div></section>
 
 <style>
-.rep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px);align-items:start;margin-top:32px}
-.dl{list-style:none;margin:0;padding:0;display:grid;gap:10px}.dl li{display:flex;gap:12px;align-items:flex-start;font-size:15px}.dl li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;background:var(--y);outline:1px solid var(--ink)}
-.find{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);box-shadow:0 18px 40px -24px rgba(16,20,24,.35)}
-.find header{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:16px 20px;background:var(--card);border-bottom:1px solid var(--line);flex-wrap:wrap}
-.sev{background:var(--red);color:#fff;font-weight:800;font-size:13px;padding:4px 10px;border-radius:6px;white-space:nowrap}
-.find table{width:100%;border-collapse:collapse;font-size:14px}.find td{padding:10px 20px;border-bottom:1px solid var(--line);vertical-align:top}.find td:first-child{color:var(--mut);width:34%;font-weight:600}
-.find pre{margin:0;padding:14px 20px;background:#0b0e12;color:#d7dee6;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
-.sample{font-size:12px;color:var(--mut);padding:10px 20px}
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:26px}
+.ph{background:var(--card);border-radius:10px;padding:16px;border-top:3px solid #3a3a44}.ph:first-child{border-color:var(--red)}
+.ph .n{font:400 30px/1 Anton,sans-serif;color:var(--red)}.ph h3{font-size:16px;margin:8px 0 4px}.ph p{font-size:13px;color:var(--mut)}
+@media(max-width:1000px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.strip{grid-template-columns:1fr}}
+</style>
+<section class="band" id="method" style="background:var(--bg2)"><div class="wrap">
+  <h2>How every episode plays</h2>
+  <p class="mut">Nothing is tested until it is authorised in writing. Intrusive steps are approved first; testing stops the moment a service degrades.</p>
+  <div class="strip" id="strip"></div>
+</div></section>
+
+<style>
+.rep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px);align-items:start;margin-top:26px}
+.dl{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}.dl li{display:flex;gap:12px}.dl li::before{content:"▶";color:var(--red);font-size:11px;margin-top:5px}
+.find{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.find header{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.sev{background:var(--red);color:#fff;font-weight:800;font-size:12px;padding:4px 10px;border-radius:4px}
+.find table{width:100%;border-collapse:collapse;font-size:14px}.find td{padding:10px 18px;border-bottom:1px solid var(--line);vertical-align:top}.find td:first-child{color:var(--mut);width:32%;font-weight:600}
+.find pre{margin:0;padding:14px 18px;background:#050507;color:#d7dee6;font:13px/1.5 ui-monospace,Menlo,monospace;overflow-x:auto}
+.find .s{font-size:12px;color:var(--mut);padding:10px 18px}
 @media(max-width:820px){.rep{grid-template-columns:1fr}}
 </style>
 <section class="band" id="report"><div class="wrap">
-  <h2>Reports your developers can act on and your board can read</h2>
+  <h2>The finale: a report people act on</h2>
   <div class="rep">
-    <div>
-      <p class="lede" style="margin-top:0">Every confirmed finding carries 18 fields, from CVSS 4.0 vector to retest steps. Inconclusive observations are listed separately, never padded into the count.</p>
-      <ul class="dl" style="margin-top:22px" id="dl"></ul>
-    </div>
+    <div><p class="mut">Every confirmed finding carries 18 fields, from CVSS 4.0 vector to retest steps. Inconclusive observations are listed separately, never padded into the count.</p><ul class="dl" id="dl"></ul></div>
     <article class="find" aria-label="Sample finding">
-      <header><h3>WEB-03 · Broken object level authorization on invoice API</h3><span class="sev">High</span></header>
-      <table><tbody id="findRows"></tbody></table>
+      <header><h3>WEB-03 · Broken object level authorization on invoice API</h3><span class="sev">HIGH</span></header>
+      <table><tbody id="fr"></tbody></table>
       <pre><code>GET /api/v2/invoices/10482 HTTP/2
 Authorization: Bearer &lt;tenant-B test user, redacted&gt;
 
 HTTP/2 200 OK   ← invoice owned by tenant A returned</code></pre>
-      <p class="sample">Sample finding for illustration. Client reports are confidential and never published.</p>
+      <p class="s">Sample finding for illustration. Client reports are confidential and never published.</p>
     </article>
   </div>
 </div></section>
 
 <style>
-.models{background:var(--card)}
-.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:32px}
-.m{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
-.m.hl{border:2px solid var(--ink);box-shadow:8px 8px 0 var(--y)}
-.m .for{font-size:14px;color:var(--mut)}.m ul{margin:4px 0 0;padding-left:18px;font-size:15px}.m li{margin:3px 0}
-.m .dur{margin-top:auto;font-weight:700;font-size:14px;padding-top:10px;border-top:1px solid var(--line)}
+.cr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}.box h3{font:400 20px Anton,sans-serif;letter-spacing:.03em;color:var(--red);margin-bottom:10px}
+.box ul{margin:0;padding-left:18px;font-size:14px}.box li{margin:5px 0}
+.tl{display:flex;flex-wrap:wrap;gap:6px}.tl span{font-size:13px;padding:4px 10px;border-radius:99px;background:#ffffff10;border:1px solid var(--line)}
+@media(max-width:900px){.cr{grid-template-columns:1fr}}
 </style>
-<section class="band models" id="engage"><div class="wrap">
-  <h2>Three ways to work together</h2>
-  <p class="lede">Pricing is quoted per scope after a free 30-minute call: asset count, roles, environments and testing window decide the effort, not a fixed rate card.</p>
-  <div class="mgrid" id="models"></div>
-</div></section>
-
-<style>
-.faq{max-width:860px}.faq details{border-bottom:1px solid var(--line);padding:6px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
-.faq summary::after{content:"+";font-size:22px;flex:none}.faq details[open] summary::after{content:"–"}.faq details p{color:var(--mut);padding:0 0 16px;max-width:70ch}
-</style>
-<section class="band" id="faq"><div class="wrap faq">
-  <h2>Questions clients ask first</h2>
-  <div style="margin-top:20px" id="faqList"></div>
-</div></section>
-
-<style>
-.contact{background:var(--y);color:var(--yink)}
-.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
-.contact .lede{color:#2b333c}.cl{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px;font-size:16px}.cl b{display:block;font-size:13px;font-weight:600;color:#3d4651}
-.cl a{font-weight:700;overflow-wrap:anywhere}
-form{background:#fff;color:#101418;border-radius:16px;padding:22px;display:grid;gap:12px;box-shadow:8px 8px 0 #101418}
-label{font-size:14px;font-weight:700;display:grid;gap:6px}
-input,select,textarea{font:16px Manrope,sans-serif;padding:11px 12px;border:1.5px solid #c9d0d8;border-radius:10px;background:#fff;color:#101418;width:100%}
-input:focus,select:focus,textarea:focus{outline:3px solid #101418;outline-offset:1px}
-form .btn{border-color:#101418;background:#101418;color:#fff}
-.out{display:none;background:#f3f5f7;border-radius:10px;padding:12px;font-size:14px;white-space:pre-wrap}.out.on{display:block}
-@media(max-width:820px){.cgrid{grid-template-columns:1fr}}
-</style>
-<section class="band contact" id="contact"><div class="wrap cgrid">
-  <div>
-    <h2>Tell me what you need tested</h2>
-    <p class="lede">Share the target type and rough size. You'll get a written scope, effort estimate and rules of engagement before any testing starts.</p>
-    <ul class="cl">
-      <li><b>Email</b><a id="cEmail" href="mailto:charnawalas1@gmail.com">charnawalas1@gmail.com</a></li>
-      <li><b>LinkedIn</b><a href="https://linkedin.com/in/snehal330">linkedin.com/in/snehal330</a></li>
-      <li><b>Freelance profiles</b><span id="cPlat">Upwork · Fiverr · Toptal · Contra · Freelancer</span></li>
-      <li><b>Based in</b><span id="cLoc">Gandhinagar, Gujarat, India · works remotely with clients worldwide (IST)</span></li>
-    </ul>
+<section class="band" id="credits" style="background:var(--bg2)"><div class="wrap">
+  <h2>Credits</h2>
+  <div class="cr">
+    <div class="box"><h3>Certifications &amp; training</h3><ul id="certs"></ul></div>
+    <div class="box"><h3>Education</h3><ul id="edu"></ul></div>
+    <div class="box"><h3>Tools on set</h3><div class="tl" id="tools"></div></div>
   </div>
-  <form id="f" novalidate>
-    <label>Your name<input id="fn" autocomplete="name" required></label>
-    <label>Work email<input id="fe" type="email" autocomplete="email" required></label>
-    <label>What needs testing?<select id="fs"><option>Web / API VAPT</option><option>Mobile app (Android / iOS)</option><option>Network &amp; configuration review</option><option>Cloud security review</option><option>Red team engagement</option><option>Not sure yet</option></select></label>
-    <label>Scope in a line<textarea id="fm" rows="3" placeholder="e.g. 1 web app, ~40 API endpoints, 3 user roles, staging"></textarea></label>
-    <button class="btn" type="submit">Prepare my enquiry</button>
-    <div class="out" id="out" aria-live="polite"></div>
-  </form>
 </div></section>
 
 <style>
-footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.md{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.md.hl{border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 20px 50px -20px #d7263d80}
+.md .badge{align-self:flex-start;font-size:12px;font-weight:800;background:var(--red);padding:3px 8px;border-radius:4px}
+.md ul{margin:0;padding-left:18px;font-size:15px}.md .dur{margin-top:auto;font-weight:700;font-size:14px;border-top:1px solid var(--line);padding-top:10px}
+.faq{max-width:860px;margin-top:40px}.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
+.faq summary::after{content:"+";font-size:24px;color:var(--red);flex:none}.faq details[open] summary::after{content:"–"}.faq details p{color:var(--mut);padding-bottom:16px}
+@media(max-width:900px){.mg{grid-template-columns:1fr}}
 </style>
-<footer><div class="wrap"><span id="fName">© 2026 Snehal Charnawala · Offensive Security Consulting</span><span>All testing performed only with written authorisation.</span></div></footer>
+<section class="band" id="engage"><div class="wrap">
+  <h2>Choose your plan</h2><p class="mut">Priced per scope after a free 30-minute call: assets, roles, environments and the testing window set the effort.</p>
+  <div class="mg" id="models"></div>
+  <div class="faq" id="faq"></div>
+</div></section>
+
+<style>
+.cta{position:relative;overflow:hidden;text-align:center;background:radial-gradient(60% 80% at 50% 0%,#d7263d40,var(--bg) 70%)}
+.cta .tbc{font:400 clamp(44px,8vw,96px)/1 Anton,sans-serif;letter-spacing:.02em}
+.cta .tbc span{color:var(--red)}
+.cta .lede{max-width:56ch;margin:14px auto 0;color:#ddd}
+.cl{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:26px}
+.cl a{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:220px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;text-align:left}
+.cl a:hover{border-color:var(--red)}.cl small{color:var(--mut);font-size:12px;font-weight:600}.cl b{overflow-wrap:anywhere}
+footer{padding:26px max(4vw,16px);color:var(--mut);font-size:13px;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="band cta" id="contact"><div class="wrap">
+  <p class="tbc">TO BE <span>CONTINUED</span>…</p>
+  <p class="lede">The next episode is yours. Share the target type and rough size, and you'll get a written scope, effort estimate and rules of engagement before any testing starts.</p>
+  <div class="cl">
+    <a href="mailto:charnawalas1@gmail.com"><small>Email</small><b>charnawalas1@gmail.com</b></a>
+    <a href="https://linkedin.com/in/snehal330"><small>LinkedIn</small><b>linkedin.com/in/snehal330</b></a>
+    <a href="#top"><small>Based in</small><b>Gandhinagar, India · remote worldwide</b></a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Snehal Charnawala · Offensive Security Consulting</span><span>All testing performed only with written authorisation.</span></div></footer>
 
 <script>
 {
-/* ---- Edit your details here ---- */
-const ME={name:"Snehal Charnawala",email:"charnawalas1@gmail.com"};
-
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-const ini=ME.name.split(/\s+/).map(w=>w[0]||'').join('').slice(0,2).toUpperCase();
-$('initials').textContent=ini;$('navName').textContent=ME.name;$('heroWho').textContent=ME.name+' · Offensive security consultant';
-$('cEmail').textContent=ME.email;$('cEmail').href='mailto:'+ME.email;
-$('fName').textContent='© '+new Date().getFullYear()+' '+ME.name+' · Offensive Security Consulting';
+$('yr').textContent=new Date().getFullYear();
+const nav=$('nav');const onS=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
 
-const icon=p=>`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-const SVC=[
- {t:"Web & API VAPT",i:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 13l-2 2 2 2M16 13l2 2-2 2"/>',d:"Black-box or grey-box testing of web apps and REST, GraphQL and SOAP APIs.",b:["Auth, session, JWT, OAuth/SAML/SSO","IDOR/BOLA, BFLA, mass assignment, tenant isolation","SQLi, SSTI, SSRF, XXE, deserialization","Business logic, race conditions, rate limits"],s:"OWASP Top 10 · ASVS · API Security Top 10 · WSTG"},
- {t:"Mobile application testing",i:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',d:"Android and iOS apps, tested statically and at runtime with the backend they talk to.",b:["APK/IPA reverse engineering, hardcoded secrets","Certificate pinning and root/jailbreak checks","Exported components, deep links, WebViews","Local storage, API and session weaknesses"],s:"OWASP MASVS · MASTG"},
- {t:"Network & configuration review",i:'<circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 11l10-5M7 13l10 5"/>',d:"External and internal infrastructure, Active Directory and hardening against benchmarks.",b:["Service enumeration and exposed admin interfaces","Segmentation, firewall and ACL validation","AD: Kerberos, ACLs, delegation, AD CS paths","TLS, SSH, SMB, RDP, LDAP, DNS configuration"],s:"PTES · CIS Benchmarks · NIST SP 800-115"},
- {t:"Cloud security review",i:'<path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9a4.5 4.5 0 0 0 1 9z"/>',d:"AWS, Azure and GCP posture plus containers, Kubernetes and serverless.",b:["IAM over-permission and escalation paths","Storage exposure and secrets in config","Metadata service and network segmentation","Kubernetes RBAC, pod security, images"],s:"CIS Foundations · Cloud provider best practice"},
- {t:"Red team engagements",i:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8" fill="currentColor"/>',d:"Goal-based adversary simulation that tests your people, process and detection, not just patches.",b:["Threat-led scenarios mapped to MITRE ATT&CK","Initial access, escalation, lateral movement","EDR, SIEM and SOC detection validation","Purple-team replay so defenders learn each step"],s:"MITRE ATT&CK · TIBER-style scoping · no destructive actions"},
- {t:"AI & LLM application security",i:'<rect x="5" y="6" width="14" height="12" rx="3"/><path d="M9 11h.01M15 11h.01M9.5 15h5M12 3v3M3 12h2M19 12h2"/>',d:"Testing for chatbots, RAG systems and AI agents that call tools or act on data.",b:["Direct and indirect prompt injection","Sensitive-information disclosure","Insecure output handling","Excessive agency and tool or MCP permissions"],s:"OWASP Top 10 for LLM Applications"}
+const EP=[
+ ["Web & API VAPT","Black-box or grey-box testing of web apps and REST, GraphQL and SOAP APIs.",["Auth, sessions, JWT, OAuth/SAML/SSO","IDOR/BOLA, BFLA, mass assignment, tenant isolation","SQLi, SSTI, SSRF, XXE, deserialization","Business logic and race conditions"],"OWASP Top 10 · ASVS · API Top 10"],
+ ["Mobile apps","Android and iOS, static and at runtime, plus the backend they talk to.",["APK/IPA reverse engineering, secrets","Pinning and root/jailbreak checks","Exported components, deep links, WebViews","Local storage and session flaws"],"OWASP MASVS · MASTG"],
+ ["Network & config","External and internal infrastructure, Active Directory and hardening.",["Service enumeration, exposed admin panels","Segmentation, firewall and ACL validation","AD: Kerberos, ACLs, delegation, AD CS","TLS, SSH, SMB, RDP, DNS configuration"],"PTES · CIS Benchmarks"],
+ ["Cloud review","AWS, Azure and GCP posture plus containers and Kubernetes.",["IAM over-permission and escalation paths","Storage exposure, secrets in config","Metadata service and network segmentation","Kubernetes RBAC and pod security"],"CIS Foundations"],
+ ["Red team","Goal-based adversary simulation that tests people, process and detection.",["Threat-led scenarios on MITRE ATT&CK","Initial access, escalation, lateral movement","EDR, SIEM and SOC detection validation","Purple-team replay for defenders"],"MITRE ATT&CK · no destructive actions"],
+ ["AI & LLM security","Chatbots, RAG systems and agents that call tools or act on data.",["Direct and indirect prompt injection","Sensitive-information disclosure","Insecure output handling","Excessive agency, tool and MCP permissions"],"OWASP Top 10 for LLM Apps"]
 ];
-$('svcGrid').innerHTML=SVC.map(s=>`<article class="svc"><div class="ic">${icon(s.i)}</div><h3>${esc(s.t)}</h3><p class="mut">${esc(s.d)}</p><ul>${s.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="std"><b>Mapped to</b> ${esc(s.s)}</p></article>`).join('');
+$('rail').innerHTML=EP.map((e,i)=>`<article class="ep"><div class="top"><span class="num">${i+1}</span><h3>${esc(e[0])}</h3></div><div class="body"><p class="d">${esc(e[1])}</p><ul>${e[2].map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="std">${esc(e[3])}</p></div></article>`).join('');
+const rail=$('rail');const step=()=>rail.querySelector('.ep').offsetWidth+14;
+$('prev').addEventListener('click',()=>rail.scrollBy({left:-step(),behavior:'smooth'}));
+$('next').addEventListener('click',()=>rail.scrollBy({left:step(),behavior:'smooth'}));
 
-const PH=[["Scope","Targets, windows, limits and written authorisation agreed."],["Recon","Passive discovery and attack-surface mapping."],["Enumerate","Services, endpoints, roles and trust boundaries."],["Discover","Manual testing; scanner output validated by hand."],["Exploit","Controlled PoCs that prove impact, nothing more."],["Post-exploit","Escalation and lateral paths with test accounts only."],["Report","CVSS 4.0, root cause, fix and a free retest."]];
-$('rail').innerHTML=PH.map((p,i)=>`<div class="ph"><span class="n">Phase ${i+1}</span><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p></div>`).join('');
-
-const TL=[
- ["Web, API and mobile","Manual testing of web applications, REST and GraphQL APIs, and Android and iOS apps, including source-code review (SAST) and DAST."],
- ["Infrastructure and cloud","External and internal networks, Active Directory attack paths, configuration reviews, cloud posture reviews, OT/IoT, thick-client and firmware testing."],
- ["Red teaming","Objective-based exercises: Active Directory attack and defence, EDR/DLP bypass validation, phishing simulation, OSINT and physical-security assessments."],
- ["Defence-side experience","SOC operations, threat intelligence, threat modelling, incident response and compromise assessments, so findings are written with the defender in mind."],
- ["Audit and AI security","VAPT and system audits against regulatory requirements, and AI-assisted assessment workflows with scope gates and human review."]
+const SE=[
+ ["Season 1","The tester","Learning the craft on real client environments.",["Web application, API and network penetration testing","Configuration reviews and source-code review (SAST)","Mobile assessments with MobSF, APKTool and Frida","Breach-and-attack simulation"]],
+ ["Season 2","Web & API deep dive","Depth over breadth on enterprise applications.",["In-depth web and API testing for enterprise clients","Burp Suite, Acunetix, OWASP ZAP and manual exploitation","Business-logic and access-control flaws"]],
+ ["Season 3","Red team lead","Leading a team across every kind of target.",["Leading pentest and red-team engagements end to end","Web, mobile, API, cloud, OT/IoT, thick-client and firmware testing","AD attack paths, EDR/DLP bypass validation, phishing simulation, physical security","SOC operations, threat intelligence, incident response and forensics"]],
+ ["Season 4","Audit & AI security","Turning offensive work into repeatable, risk-focused capability.",["VAPT and system audits against regulatory requirements","Audit frameworks and remediation closure","AI-assisted assessment workflows with scope gates and human review","Testing AI-enabled apps for prompt injection and excessive agency"]]
 ];
-$('tl').innerHTML=TL.map(t=>`<li><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p></li>`).join('');
-const CERTS=["PG Certificate in Cyber Security Management & Data Science – IIM Nagpur","Web Security Certification – IIT Bombay (2025)","Advanced Hands-On AI Security Workshop (2026)","Certified Information Security Professional (CISP)","MITRE ATT&CK Defender – Cyber Threat Intelligence","ICSI Certified Network Security Specialist (CNSS)","Cyber Security Foundation Professional Certificate (CSFPC)"];
-$('certs').innerHTML=CERTS.map(x=>`<li>${esc(x)}</li>`).join('');
-const EDU=["PG Diploma in Cyber Security – CHARUSAT (CSPIT), 2022","B.Tech, Information Technology – CHARUSAT (CSPIT), 2019"];
-$('edu').innerHTML=EDU.map(x=>`<li>${esc(x)}</li>`).join('');
-const TOOLS=["Burp Suite","Nessus","Nmap","Acunetix","OWASP ZAP","Kali Linux","MobSF","Frida","APKTool","Splunk","CrowdStrike","Prowler","Wireshark","Hydra","John the Ripper","FTK Imager","Autopsy"];
-$('tools').innerHTML=TOOLS.map(x=>`<span>${esc(x)}</span>`).join('');
+let cur=SE.length-1;
+const renderS=()=>{$('tabs').innerHTML=SE.map((s,i)=>`<button type="button" role="tab" aria-selected="${i===cur}" data-i="${i}">${esc(s[0])}</button>`).join('');
+ const s=SE[cur];$('season').innerHTML=`<div><div class="big">${esc(s[0])}</div><h3>${esc(s[1])}</h3><p class="mut">${esc(s[2])}</p></div><ul>${s[3].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`};
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;renderS()}});renderS();
 
-const DL=["Executive summary in plain business language","Scope, methodology and attack-surface overview","Technical findings with sanitised PoC and evidence","CWE, OWASP and MITRE ATT&CK mapping","Prioritised remediation roadmap","Retest and closure report","Debrief call with your engineering team"];
-$('dl').innerHTML=DL.map(x=>`<li>${esc(x)}</li>`).join('');
+const PH=[["Scope","Targets, windows, limits and written authorisation."],["Recon","Passive discovery and attack-surface mapping."],["Enumerate","Services, endpoints, roles, trust boundaries."],["Discover","Manual testing; scanner output validated by hand."],["Exploit","Controlled PoCs that prove impact, nothing more."],["Post-exploit","Escalation and lateral paths with test accounts."],["Report","CVSS 4.0, root cause, fix and a free retest."]];
+$('strip').innerHTML=PH.map((p,i)=>`<div class="ph"><span class="n">0${i+1}</span><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p></div>`).join('');
 
-const FR=[["CVSS 4.0","7.1 · AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"],["Root cause","Invoice lookup checks the session but not that the invoice belongs to the caller's tenant"],["Impact","Any signed-in user can read other customers' invoices by changing the ID"],["Mapping","CWE-639 · OWASP API1:2023"],["Fix","Enforce ownership in the data-access layer; add a cross-tenant regression test"]];
-$('findRows').innerHTML=FR.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('');
+$('dl').innerHTML=["Executive summary in plain business language","Scope, methodology and attack-surface overview","Findings with sanitised PoC and evidence","CWE, OWASP and MITRE ATT&CK mapping","Prioritised remediation roadmap","Retest and closure report","Debrief call with your engineers"].map(x=>`<li>${esc(x)}</li>`).join('');
+$('fr').innerHTML=[["CVSS 4.0","7.1 · AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N"],["Root cause","Lookup checks the session but not that the invoice belongs to the caller's tenant"],["Impact","Any signed-in user can read other customers' invoices by changing the ID"],["Mapping","CWE-639 · OWASP API1:2023"],["Fix","Enforce ownership in the data layer; add a cross-tenant regression test"]].map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('');
 
-const MD=[
- {t:"Fixed-scope assessment",f:"For a release, a compliance audit or a client security questionnaire.",b:["One or more apps, APIs or networks","Report, debrief and one retest","Grey-box or black-box"],d:"Typically 1–3 weeks"},
- {t:"Red team engagement",f:"For mature teams that want to test detection and response end to end.",b:["Objective-based scenario","Rules of engagement signed by both sides","Attack narrative and ATT&CK coverage matrix","Purple-team replay session"],d:"Typically 3–6 weeks",h:1},
- {t:"Security retainer",f:"For product teams shipping every sprint.",b:["Monthly testing hours","New-feature and pre-release testing","Priority retests and advice on fixes"],d:"Monthly, cancel with notice"}
-];
-$('models').innerHTML=MD.map(m=>`<article class="m${m.h?' hl':''}"><h3>${esc(m.t)}</h3><p class="for">${esc(m.f)}</p><ul>${m.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="dur">${esc(m.d)}</p></article>`).join('');
+$('certs').innerHTML=["PG Certificate, Cyber Security Management & Data Science – IIM Nagpur","Web Security Certification – IIT Bombay (2025)","Advanced Hands-On AI Security Workshop (2026)","Certified Information Security Professional (CISP)","MITRE ATT&CK Defender – Cyber Threat Intelligence","ICSI Certified Network Security Specialist (CNSS)","Cyber Security Foundation Professional Certificate"].map(x=>`<li>${esc(x)}</li>`).join('');
+$('edu').innerHTML=["PG Diploma in Cyber Security – CHARUSAT (CSPIT), 2022","B.Tech, Information Technology – CHARUSAT (CSPIT), 2019","Diploma, Information Technology – Surat, 2016"].map(x=>`<li>${esc(x)}</li>`).join('');
+$('tools').innerHTML=["Burp Suite","Nessus","Nmap","Acunetix","OWASP ZAP","Kali Linux","MobSF","Frida","APKTool","Splunk","CrowdStrike","Prowler","Wireshark","Bettercap","Hydra","John the Ripper","FTK Imager","Autopsy"].map(x=>`<span>${esc(x)}</span>`).join('');
 
-const FAQ=[["Do you need written permission before testing?","Yes, always. Testing starts only after a signed authorisation letter and rules of engagement from someone entitled to approve testing of the assets, including any cloud or hosting provider requirements."],["Will testing break production?","Intrusive tests are agreed in advance, run in approved windows and stop at once if a service degrades. Staging is preferred where it mirrors production. No production data is modified."],["How do you handle our data?","Only the minimum evidence needed is collected, sensitive values are redacted in the report, and working data is deleted after closure as set out in the NDA."],["What's the difference between VAPT and red teaming?","VAPT finds as many weaknesses as possible in a defined scope. Red teaming pursues one realistic objective quietly to test whether your team detects and responds."],["Do you sign NDAs and work through platforms?","Yes. Engagements can run through Upwork, Fiverr, Toptal or a direct contract, with a mutual NDA in either case."],["Is a retest included?","One retest of the reported findings is included within an agreed period after the report."]];
-$('faqList').innerHTML=FAQ.map(q=>`<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join('');
+const MD=[{t:"Single episode",f:"Fixed-scope assessment for a release, an audit or a customer questionnaire.",b:["One or more apps, APIs or networks","Report, debrief and one retest","Grey-box or black-box"],d:"Typically 1–3 weeks"},
+ {t:"Full season",f:"Red team engagement for teams that want detection and response tested end to end.",b:["Objective-based scenario","Signed rules of engagement","Attack narrative and ATT&CK matrix","Purple-team replay"],d:"Typically 3–6 weeks",h:1},
+ {t:"Subscription",f:"Security retainer for product teams shipping every sprint.",b:["Monthly testing hours","Pre-release feature testing","Priority retests and fix advice"],d:"Monthly, cancel with notice"}];
+$('models').innerHTML=MD.map(m=>`<article class="md${m.h?' hl':''}">${m.h?'<span class="badge">MOST COMPLETE</span>':''}<h3>${esc(m.t)}</h3><p class="mut">${esc(m.f)}</p><ul>${m.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="dur">${esc(m.d)}</p></article>`).join('');
 
-$('f').addEventListener('submit',e=>{e.preventDefault();const o=$('out'),n=$('fn').value.trim(),em=$('fe').value.trim();
- if(!n||!/^\S+@\S+\.\S+$/.test(em)){o.textContent='Please add your name and a valid work email.';o.classList.add('on');return}
- const body=`Name: ${n}\nEmail: ${em}\nService: ${$('fs').value}\nScope: ${$('fm').value.trim()||'-'}`;
- o.textContent='Your enquiry is ready. Email it to '+ME.email+':\n\n'+body;o.classList.add('on');
- const a=document.createElement('a');a.href='mailto:'+ME.email+'?subject='+encodeURIComponent('Security assessment enquiry – '+$('fs').value)+'&body='+encodeURIComponent(body);a.textContent='Open in my email app';a.className='btn';a.style.marginTop='10px';a.style.display='flex';o.appendChild(document.createElement('br'));o.appendChild(a);
- try{navigator.clipboard.writeText(body)}catch(_){}
-});
-
-/* attack path graph */
-const s=$('path');
-const N=[["Recon","Exposed staging host",0],["Initial access","IDOR on API",1],["Escalation","Leaked cloud key",2],["Lateral move","Over-permissive IAM",3],["Objective","Customer data store",4]];
-const C=["Asset inventory","Ownership checks","Secret scanning","Least privilege","Detection alert"];
-const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const nar=W<720;const pad=nar?24:48;let h='';
- h+=`<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--red)"/></marker></defs>`;
- const pts=N.map((n,i)=>nar?{x:pad+40,y:pad+20+i*((H-2*pad-40)/4)}:{x:pad+60+i*((W-2*pad-120)/4),y:H*0.42+(i%2?-34:34)});
- for(let i=0;i<4;i++){const a=pts[i],b=pts[i+1];h+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="var(--red)" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#ar)"><animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.2s" repeatCount="indefinite"/></line>`}
- pts.forEach((p,i)=>{const n=N[i],last=i===4;
-  h+=`<circle cx="${p.x}" cy="${p.y+4}" r="22" fill="#000" opacity=".12"/><circle cx="${p.x}" cy="${p.y}" r="22" fill="${last?'var(--y)':'var(--bg)'}" stroke="var(--red)" stroke-width="3"/><text x="${p.x}" y="${p.y+5}" text-anchor="middle" font-weight="800" font-size="14" fill="${last?'#101418':'var(--ink)'}">${i+1}</text>`;
-  const lx=nar?p.x+36:p.x,ly=nar?p.y-4:(i%2?p.y-40:p.y+48),an=nar?'start':'middle';
-  h+=`<text x="${lx}" y="${ly}" text-anchor="${an}" font-weight="800" font-size="15" fill="var(--ink)">${esc(n[0])}</text><text x="${lx}" y="${ly+18}" text-anchor="${an}" font-size="13" fill="var(--mut)">${esc(n[1])}</text>`;
-  const cx=nar?p.x+36:p.x,cy=nar?p.y+34:H-pad-6;const cw=Math.min(140,nar?150:(W-2*pad)/5-10);
-  h+=`<rect x="${nar?cx:cx-cw/2}" y="${cy-18}" width="${cw}" height="26" rx="13" fill="color-mix(in srgb,var(--grn) 14%,transparent)" stroke="var(--grn)"/><text x="${nar?cx+cw/2:cx}" y="${cy}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--grn)">${esc(C[i])}</text>`;
-  if(!nar)h+=`<line x1="${p.x}" y1="${p.y+24}" x2="${p.x}" y2="${cy-20}" stroke="var(--grn)" stroke-width="1.5" stroke-dasharray="2 4" opacity="${i%2?1:0}"/>`;
- });
- if(!nar)h+=`<text x="${pad}" y="${pad-6}" font-size="13" font-weight="700" fill="var(--mut)">Sample attack path · each step proven, each break point named</text>`;
- s.innerHTML=h};
-const ro=new ResizeObserver(draw);ro.observe(s);draw();
+$('faq').innerHTML=[["Do you need written permission before testing?","Always. Testing starts only after a signed authorisation letter and rules of engagement from someone entitled to approve testing of the assets."],["Will testing break production?","Intrusive tests are agreed in advance, run in approved windows and stop at once if a service degrades. Staging is preferred where it mirrors production."],["How do you handle our data?","Only the minimum evidence is collected, sensitive values are redacted, and working data is deleted at closure as the NDA sets out."],["VAPT or red teaming?","VAPT finds as many weaknesses as possible in a defined scope. Red teaming pursues one realistic objective quietly to test detection and response."],["Is a retest included?","Yes, one retest of reported findings within an agreed period after the report."]].map(q=>`<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join('');
 }
 </script>
 </body>
